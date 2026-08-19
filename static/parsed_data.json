@@ -1,0 +1,2037 @@
+[
+  {
+    "name": "General - Event Driven Frameworks",
+    "items": [
+      {
+        "Repository": "[vnpy](https://github.com/vnpy/vnpy)",
+        "Description": "Python-based open source quantitative trading system development framework, officially released in January 2015, has grown step by step into a full-featured quantitative trading platform",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/vnpy/vnpy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "vnpy",
+        "Link": "https://github.com/vnpy/vnpy",
+        "Repo_Path": "vnpy/vnpy"
+      },
+      {
+        "Repository": "[zipline](https://github.com/quantopian/zipline)",
+        "Description": "Zipline is a Pythonic algorithmic trading library. It is an event-driven system for backtesting.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/quantopian/zipline)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "zipline",
+        "Link": "https://github.com/quantopian/zipline",
+        "Repo_Path": "quantopian/zipline"
+      },
+      {
+        "Repository": "[backtrader](https://github.com/mementum/backtrader)",
+        "Description": "Event driven Python Backtesting library for trading strategies",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/mementum/backtrader)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "backtrader",
+        "Link": "https://github.com/mementum/backtrader",
+        "Repo_Path": "mementum/backtrader"
+      },
+      {
+        "Repository": "[QUANTAXIS](https://github.com/QUANTAXIS/QUANTAXIS)",
+        "Description": "QUANTAXIS \u652f\u6301\u4efb\u52a1\u8c03\u5ea6 \u5206\u5e03\u5f0f\u90e8\u7f72\u7684 \u80a1\u7968/\u671f\u8d27/\u671f\u6743/\u6e2f\u80a1/\u865a\u62df\u8d27\u5e01 \u6570\u636e/\u56de\u6d4b/\u6a21\u62df/\u4ea4\u6613/\u53ef\u89c6\u5316/\u591a\u8d26\u6237 \u7eaf\u672c\u5730\u91cf\u5316\u89e3\u51b3\u65b9\u6848",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/QUANTAXIS/QUANTAXIS)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "QUANTAXIS",
+        "Link": "https://github.com/QUANTAXIS/QUANTAXIS",
+        "Repo_Path": "QUANTAXIS/QUANTAXIS"
+      },
+      {
+        "Repository": "[QuantConnect](https://github.com/QuantConnect/Lean)",
+        "Description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/QuantConnect/Lean)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "QuantConnect",
+        "Link": "https://github.com/QuantConnect/Lean",
+        "Repo_Path": "QuantConnect/Lean"
+      },
+      {
+        "Repository": "[Rqalpha](https://github.com/ricequant/rqalpha)",
+        "Description": "A extendable, replaceable Python algorithmic backtest && trading framework supporting multiple securities",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ricequant/rqalpha)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Rqalpha",
+        "Link": "https://github.com/ricequant/rqalpha",
+        "Repo_Path": "ricequant/rqalpha"
+      },
+      {
+        "Repository": "[finmarketpy](https://github.com/cuemacro/finmarketpy)",
+        "Description": "Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians)",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/cuemacro/finmarketpy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "finmarketpy",
+        "Link": "https://github.com/cuemacro/finmarketpy",
+        "Repo_Path": "cuemacro/finmarketpy"
+      },
+      {
+        "Repository": "[backtesting.py](https://github.com/kernc/backtesting.py)",
+        "Description": "Backtesting.py is a Python framework for inferring viability of trading strategies on historical (past) data. Improved upon the vision of Backtrader, and by all means surpassingly comparable to other accessible alternatives, Backtesting.py is lightweight, fast, user-friendly, intuitive, interactive, intelligent and, hopefully, future-proof.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/kernc/backtesting.py)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "backtesting.py",
+        "Link": "https://github.com/kernc/backtesting.py",
+        "Repo_Path": "kernc/backtesting.py"
+      },
+      {
+        "Repository": "[zvt](https://github.com/zvtvz/zvt)",
+        "Description": "Modular quant framework",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/zvtvz/zvt)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "zvt",
+        "Link": "https://github.com/zvtvz/zvt",
+        "Repo_Path": "zvtvz/zvt"
+      },
+      {
+        "Repository": "[WonderTrader](https://github.com/wondertrader/wondertrader)",
+        "Description": "WonderTrader\u2014\u2014\u91cf\u5316\u7814\u53d1\u4ea4\u6613\u4e00\u7ad9\u5f0f\u6846\u67b6",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/wondertrader/wondertrader)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "WonderTrader",
+        "Link": "https://github.com/wondertrader/wondertrader",
+        "Repo_Path": "wondertrader/wondertrader"
+      },
+      {
+        "Repository": "[nautilus_trader](https://github.com/nautechsystems/nautilus_trader)",
+        "Description": "A high-performance algorithmic trading platform and event-driven backtester",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/nautechsystems/nautilus_trader)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "nautilus_trader",
+        "Link": "https://github.com/nautechsystems/nautilus_trader",
+        "Repo_Path": "nautechsystems/nautilus_trader"
+      },
+      {
+        "Repository": "[PandoraTrader](https://github.com/pegasusTrader/PandoraTrader)",
+        "Description": "High-frequency quantitative trading platform based on c++ development, supporting multiple trading APIs and cross-platform",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pegasusTrader/PandoraTrader)",
+        "Made with": "![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg)",
+        "Name": "PandoraTrader",
+        "Link": "https://github.com/pegasusTrader/PandoraTrader",
+        "Repo_Path": "pegasusTrader/PandoraTrader"
+      },
+      {
+        "Repository": "[HFTBacktest](https://github.com/nkaz001/hftbacktest)",
+        "Description": "Highly precise backtest on HFT data in Python+Numba",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/nkaz001/hftbacktest)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "HFTBacktest",
+        "Link": "https://github.com/nkaz001/hftbacktest",
+        "Repo_Path": "nkaz001/hftbacktest"
+      },
+      {
+        "Repository": "[aat](https://github.com/AsyncAlgoTrading/aat)",
+        "Description": "An asynchronous, event-driven framework for writing algorithmic trading strategies in python with optional acceleration in C++. It is designed to be modular and extensible, with support for a wide variety of instruments and strategies, live trading across (and between) multiple exchanges.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/AsyncAlgoTrading/aat)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "aat",
+        "Link": "https://github.com/AsyncAlgoTrading/aat",
+        "Repo_Path": "AsyncAlgoTrading/aat"
+      },
+      {
+        "Repository": "[sdoosa-algo-trade-python](https://github.com/sreenivasdoosa/sdoosa-algo-trade-python)",
+        "Description": "This project is mainly for newbies into algo trading who are interested in learning to code their own trading algo using python interpreter.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/sreenivasdoosa/sdoosa-algo-trade-python)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "sdoosa-algo-trade-python",
+        "Link": "https://github.com/sreenivasdoosa/sdoosa-algo-trade-python",
+        "Repo_Path": "sreenivasdoosa/sdoosa-algo-trade-python"
+      },
+      {
+        "Repository": "[lumibot](https://github.com/Lumiwealth/lumibot)",
+        "Description": "A very simple yet useful backtesting and sample based live trading framework (a bit slow to run...)",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/Lumiwealth/lumibot)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "lumibot",
+        "Link": "https://github.com/Lumiwealth/lumibot",
+        "Repo_Path": "Lumiwealth/lumibot"
+      },
+      {
+        "Repository": "[quanttrader](https://github.com/letianzj/quanttrader)",
+        "Description": "Backtest and live trading in Python. Event based. Similar to backtesting.py.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/letianzj/quanttrader)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "quanttrader",
+        "Link": "https://github.com/letianzj/quanttrader",
+        "Repo_Path": "letianzj/quanttrader"
+      },
+      {
+        "Repository": "[gobacktest](https://github.com/gobacktest/gobacktest)",
+        "Description": "A Go implementation of event-driven backtesting framework",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/gobacktest/gobacktest)",
+        "Made with": "![made-with-go](https://img.shields.io/badge/Made%20with-Go-1f425f.svg)",
+        "Name": "gobacktest",
+        "Link": "https://github.com/gobacktest/gobacktest",
+        "Repo_Path": "gobacktest/gobacktest"
+      },
+      {
+        "Repository": "[FlashFunk](https://github.com/HFQR/FlashFunk)",
+        "Description": "High Performance Runtime in Rust",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/HFQR/FlashFunk)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "FlashFunk",
+        "Link": "https://github.com/HFQR/FlashFunk",
+        "Repo_Path": "HFQR/FlashFunk"
+      }
+    ]
+  },
+  {
+    "name": "General - Vector Based Frameworks",
+    "items": [
+      {
+        "Repository": "[vectorbt](https://github.com/polakowo/vectorbt)",
+        "Description": "vectorbt takes a novel approach to backtesting: it operates entirely on pandas and NumPy objects, and is accelerated by Numba to analyze any data at speed and scale. This allows for testing of many thousands of strategies in seconds.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/polakowo/vectorbt)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "vectorbt",
+        "Link": "https://github.com/polakowo/vectorbt",
+        "Repo_Path": "polakowo/vectorbt"
+      },
+      {
+        "Repository": "[pysystemtrade](https://github.com/robcarver17/pysystemtrade)",
+        "Description": "Systematic Trading in python from book Systematic Trading by Rob Carver",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/robcarver17/pysystemtrade)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "pysystemtrade",
+        "Link": "https://github.com/robcarver17/pysystemtrade",
+        "Repo_Path": "robcarver17/pysystemtrade"
+      },
+      {
+        "Repository": "[bt](https://github.com/pmorissette/bt)",
+        "Description": "Flexible backtesting for Python based on Algo and Strategy Tree",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pmorissette/bt)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "bt",
+        "Link": "https://github.com/pmorissette/bt",
+        "Repo_Path": "pmorissette/bt"
+      }
+    ]
+  },
+  {
+    "name": "Cryptocurrencies",
+    "items": [
+      {
+        "Repository": "[Freqtrade](https://github.com/freqtrade/freqtrade)",
+        "Description": "Freqtrade is a free and open source crypto trading bot written in Python. It is designed to support all major exchanges and be controlled via Telegram. It contains backtesting, plotting and money management tools as well as strategy optimization by machine learning.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/freqtrade/freqtrade)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Freqtrade",
+        "Link": "https://github.com/freqtrade/freqtrade",
+        "Repo_Path": "freqtrade/freqtrade"
+      },
+      {
+        "Repository": "[Jesse](https://github.com/jesse-ai/jesse)",
+        "Description": "Jesse is an advanced crypto trading framework which aims to simplify researching and defining trading strategies.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/jesse-ai/jesse)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Jesse",
+        "Link": "https://github.com/jesse-ai/jesse",
+        "Repo_Path": "jesse-ai/jesse"
+      },
+      {
+        "Repository": "[OctoBot](https://github.com/Drakkar-Software/OctoBot)",
+        "Description": "Cryptocurrency trading bot for TA, arbitrage and social trading with an advanced web interface",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/Drakkar-Software/OctoBot)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "OctoBot",
+        "Link": "https://github.com/Drakkar-Software/OctoBot",
+        "Repo_Path": "Drakkar-Software/OctoBot"
+      },
+      {
+        "Repository": "[Kelp](https://github.com/stellar/kelp)",
+        "Description": "Kelp is a free and open-source trading bot for the Stellar DEX and 100+ centralized exchanges",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/stellar/kelp)",
+        "Made with": "![made-with-go](https://img.shields.io/badge/Made%20with-Go-1f425f.svg)",
+        "Name": "Kelp",
+        "Link": "https://github.com/stellar/kelp",
+        "Repo_Path": "stellar/kelp"
+      },
+      {
+        "Repository": "[openlimits](https://github.com/nash-io/openlimits)",
+        "Description": "A Rust high performance cryptocurrency trading API with support for multiple exchanges and language wrappers.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/nash-io/openlimits)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "openlimits",
+        "Link": "https://github.com/nash-io/openlimits",
+        "Repo_Path": "nash-io/openlimits"
+      },
+      {
+        "Repository": "[bTrader](https://github.com/gabriel-milan/btrader)",
+        "Description": "Triangle arbitrage trading bot for Binance",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/gabriel-milan/btrader)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "bTrader",
+        "Link": "https://github.com/gabriel-milan/btrader",
+        "Repo_Path": "gabriel-milan/btrader"
+      },
+      {
+        "Repository": "[crypto-crawler-rs](https://github.com/crypto-crawler/crypto-crawler-rs)",
+        "Description": "Crawl orderbook and trade messages from crypto exchanges",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/crypto-crawler/crypto-crawler-rs)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "crypto-crawler-rs",
+        "Link": "https://github.com/crypto-crawler/crypto-crawler-rs",
+        "Repo_Path": "crypto-crawler/crypto-crawler-rs"
+      },
+      {
+        "Repository": "[Hummingbot](https://github.com/CoinAlpha/hummingbot)",
+        "Description": "A client for crypto market making",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/CoinAlpha/hummingbot)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Hummingbot",
+        "Link": "https://github.com/CoinAlpha/hummingbot",
+        "Repo_Path": "CoinAlpha/hummingbot"
+      },
+      {
+        "Repository": "[cryptotrader-core](https://github.com/monomadic/cryptotrader-core)",
+        "Description": "Simple to use Crypto Exchange REST API client in rust.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/monomadic/cryptotrader-core)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "cryptotrader-core",
+        "Link": "https://github.com/monomadic/cryptotrader-core",
+        "Repo_Path": "monomadic/cryptotrader-core"
+      }
+    ]
+  },
+  {
+    "name": "Trading bots",
+    "items": [
+      {
+        "Repository": "[Blackbird](https://github.com/butor/blackbird)",
+        "Description": "Blackbird Bitcoin Arbitrage: a long/short market-neutral strategy",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/butor/blackbird)",
+        "Made with": "![made-with-c++](https://img.shields.io/badge/Made%20with-c++-1f425f.svg)",
+        "Name": "Blackbird",
+        "Link": "https://github.com/butor/blackbird",
+        "Repo_Path": "butor/blackbird"
+      },
+      {
+        "Repository": "[bitcoin-arbitrage](https://github.com/maxme/bitcoin-arbitrage)",
+        "Description": "Bitcoin arbitrage - opportunity detector",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/maxme/bitcoin-arbitrage)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "bitcoin-arbitrage",
+        "Link": "https://github.com/maxme/bitcoin-arbitrage",
+        "Repo_Path": "maxme/bitcoin-arbitrage"
+      },
+      {
+        "Repository": "[ThetaGang](https://github.com/brndnmtthws/thetagang)",
+        "Description": "ThetaGang is an IBKR bot for collecting money",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/brndnmtthws/thetagang)",
+        "Made with": "![made-with-typescript](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "ThetaGang",
+        "Link": "https://github.com/brndnmtthws/thetagang",
+        "Repo_Path": "brndnmtthws/thetagang"
+      },
+      {
+        "Repository": "[czsc](https://github.com/waditu/czsc)",
+        "Description": "\u7f20\u4e2d\u8bf4\u7985\u6280\u672f\u5206\u6790\u5de5\u5177\uff1b\u7f20\u8bba\uff1b\u80a1\u7968\uff1b\u671f\u8d27\uff1bQuant\uff1b\u91cf\u5316\u4ea4\u6613",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/waditu/czsc)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "czsc",
+        "Link": "https://github.com/waditu/czsc",
+        "Repo_Path": "waditu/czsc"
+      },
+      {
+        "Repository": "[R2 Bitcoin Arbitrager](https://github.com/bitrinjani/r2)",
+        "Description": "R2 Bitcoin Arbitrager is an automatic arbitrage trading system powered by Node.js + TypeScript",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/bitrinjani/r2)",
+        "Made with": "![made-with-typescript](https://img.shields.io/badge/Made%20with-TypeScript-1f425f.svg)",
+        "Name": "R2 Bitcoin Arbitrager",
+        "Link": "https://github.com/bitrinjani/r2",
+        "Repo_Path": "bitrinjani/r2"
+      },
+      {
+        "Repository": "[analyzingalpha](https://github.com/leosmigel/analyzingalpha)",
+        "Description": "Implementation of simple strategies",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/leosmigel/analyzingalpha)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "analyzingalpha",
+        "Link": "https://github.com/leosmigel/analyzingalpha",
+        "Repo_Path": "leosmigel/analyzingalpha"
+      },
+      {
+        "Repository": "[PyTrendFollow](https://github.com/chrism2671/PyTrendFollow)",
+        "Description": "PyTrendFollow - systematic futures trading using trend following",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/chrism2671/PyTrendFollow)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "PyTrendFollow",
+        "Link": "https://github.com/chrism2671/PyTrendFollow",
+        "Repo_Path": "chrism2671/PyTrendFollow"
+      }
+    ]
+  },
+  {
+    "name": "Indicators",
+    "items": [
+      {
+        "Repository": "[ta-lib](https://github.com/mrjbq7/ta-lib)",
+        "Description": "Perform technical analysis of financial market data",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/mrjbq7/ta-lib)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "ta-lib",
+        "Link": "https://github.com/mrjbq7/ta-lib",
+        "Repo_Path": "mrjbq7/ta-lib"
+      },
+      {
+        "Repository": "[go-tart](https://github.com/iamjinlei/go-tart)",
+        "Description": "A Go implementation of the [ta-lib]((https://github.com/mrjbq7/ta-lib) with streaming update support",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/iamjinlei/go-tart)",
+        "Made with": "![made-with-go](https://img.shields.io/badge/Made%20with-go-1f425f.svg)",
+        "Name": "go-tart",
+        "Link": "https://github.com/iamjinlei/go-tart",
+        "Repo_Path": "iamjinlei/go-tart"
+      },
+      {
+        "Repository": "[pandas-ta](https://github.com/twopirllc/pandas-ta)",
+        "Description": "Pandas Technical Analysis (Pandas TA) is an easy to use library that leverages the Pandas package with more than 130 Indicators and Utility functions and more than 60 TA Lib Candlestick Patterns",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/twopirllc/pandas-ta)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "pandas-ta",
+        "Link": "https://github.com/twopirllc/pandas-ta",
+        "Repo_Path": "twopirllc/pandas-ta"
+      },
+      {
+        "Repository": "[finta](https://github.com/peerchemist/finta)",
+        "Description": "Common financial technical indicators implemented in Pandas",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/peerchemist/finta)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "finta",
+        "Link": "https://github.com/peerchemist/finta",
+        "Repo_Path": "peerchemist/finta"
+      },
+      {
+        "Repository": "[ta-rust](https://github.com/greyblake/ta-rs)",
+        "Description": "Technical analysis library for Rust language",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/greyblake/ta-rs)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "ta-rust",
+        "Link": "https://github.com/greyblake/ta-rs",
+        "Repo_Path": "greyblake/ta-rs"
+      }
+    ]
+  },
+  {
+    "name": "Metrics computation",
+    "items": [
+      {
+        "Repository": "[quantstats](https://github.com/ranaroussi/quantstats)",
+        "Description": "Portfolio analytics for quants, written in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ranaroussi/quantstats)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "quantstats",
+        "Link": "https://github.com/ranaroussi/quantstats",
+        "Repo_Path": "ranaroussi/quantstats"
+      },
+      {
+        "Repository": "[ffn](https://github.com/pmorissette/ffn)",
+        "Description": "A financial function library for Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pmorissette/ffn)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "ffn",
+        "Link": "https://github.com/pmorissette/ffn",
+        "Repo_Path": "pmorissette/ffn"
+      }
+    ]
+  },
+  {
+    "name": "Optimization",
+    "items": [
+      {
+        "Repository": "[PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt)",
+        "Description": "Financial portfolio optimizations in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/robertmartin8/PyPortfolioOpt)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "PyPortfolioOpt",
+        "Link": "https://github.com/robertmartin8/PyPortfolioOpt",
+        "Repo_Path": "robertmartin8/PyPortfolioOpt"
+      },
+      {
+        "Repository": "[Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)",
+        "Description": "Portfolio Optimization and Quantitative Strategic Asset Allocation in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/dcajasn/Riskfolio-Lib)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Riskfolio-Lib",
+        "Link": "https://github.com/dcajasn/Riskfolio-Lib",
+        "Repo_Path": "dcajasn/Riskfolio-Lib"
+      },
+      {
+        "Repository": "[empyrial](https://github.com/ssantoshp/Empyrial)",
+        "Description": "Empyrial is a Python-based open-source quantitative investment library dedicated to financial institutions and retail investors, officially released in March 2021",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ssantoshp/Empyrial)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "empyrial",
+        "Link": "https://github.com/ssantoshp/Empyrial",
+        "Repo_Path": "ssantoshp/Empyrial"
+      },
+      {
+        "Repository": "[Deepdow](https://github.com/jankrepl/deepdow)",
+        "Description": "Python package connecting portfolio optimization and deep learning. Its goal is to facilitate research of networks that perform weight allocation in one forward pass.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/jankrepl/deepdow)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Deepdow",
+        "Link": "https://github.com/jankrepl/deepdow",
+        "Repo_Path": "jankrepl/deepdow"
+      },
+      {
+        "Repository": "[spectre](https://github.com/Heerozh/spectre)",
+        "Description": "Portfolio Optimization and Quantitative Strategic Asset Allocation in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/Heerozh/spectre)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "spectre",
+        "Link": "https://github.com/Heerozh/spectre",
+        "Repo_Path": "Heerozh/spectre"
+      }
+    ]
+  },
+  {
+    "name": "Pricing",
+    "items": [
+      {
+        "Repository": "[tf-quant-finance](https://github.com/google/tf-quant-finance)",
+        "Description": "High-performance TensorFlow library for quantitative finance from Google",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/google/tf-quant-finance)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "tf-quant-finance",
+        "Link": "https://github.com/google/tf-quant-finance",
+        "Repo_Path": "google/tf-quant-finance"
+      },
+      {
+        "Repository": "[FinancePy](https://github.com/domokane/FinancePy)",
+        "Description": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/domokane/FinancePy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "FinancePy",
+        "Link": "https://github.com/domokane/FinancePy",
+        "Repo_Path": "domokane/FinancePy"
+      },
+      {
+        "Repository": "[PyQL](https://github.com/enthought/pyql)",
+        "Description": "Python wrapper of the famous pricing library QuantLib",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/enthought/pyql)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "PyQL",
+        "Link": "https://github.com/enthought/pyql",
+        "Repo_Path": "enthought/pyql"
+      }
+    ]
+  },
+  {
+    "name": "Risk",
+    "items": [
+      {
+        "Repository": "[pyfolio](https://github.com/quantopian/pyfolio)",
+        "Description": "Portfolio and risk analytics in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/quantopian/pyfolio)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "pyfolio",
+        "Link": "https://github.com/quantopian/pyfolio",
+        "Repo_Path": "quantopian/pyfolio"
+      }
+    ]
+  },
+  {
+    "name": "Broker APIs",
+    "items": [
+      {
+        "Repository": "[ccxt](https://github.com/ccxt/ccxt)",
+        "Description": "A JavaScript / Python / PHP cryptocurrency trading API with support for more than 100 bitcoin/altcoin exchanges",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ccxt/ccxt)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "ccxt",
+        "Link": "https://github.com/ccxt/ccxt",
+        "Repo_Path": "ccxt/ccxt"
+      },
+      {
+        "Repository": "[Ib_insync](https://github.com/erdewit/ib_insync)",
+        "Description": "Python sync/async framework for Interactive Brokers.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/erdewit/ib_insync)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Ib_insync",
+        "Link": "https://github.com/erdewit/ib_insync",
+        "Repo_Path": "erdewit/ib_insync"
+      },
+      {
+        "Repository": "[Coinnect](https://github.com/hugues31/coinnect)",
+        "Description": "Coinnect is a Rust library aiming to provide a complete access to main crypto currencies exchanges via REST API.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/hugues31/coinnect)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "Coinnect",
+        "Link": "https://github.com/hugues31/coinnect",
+        "Repo_Path": "hugues31/coinnect"
+      },
+      {
+        "Repository": "[PENDAX](https://github.com/CompendiumFi/PENDAX-SDK)",
+        "Description": "Javascript SDK for Trading, Data, and Websockets for FTX, FTXUS, OKX, Bybit, & More.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/CompendiumFi/PENDAX-SDK)",
+        "Made with": "![made-with-javascript](https://img.shields.io/badge/Made%20with-Javascript-1f425f.svg)",
+        "Name": "PENDAX",
+        "Link": "https://github.com/CompendiumFi/PENDAX-SDK",
+        "Repo_Path": "CompendiumFi/PENDAX-SDK"
+      }
+    ]
+  },
+  {
+    "name": "General",
+    "items": [
+      {
+        "Repository": "[OpenBB Terminal](https://github.com/OpenBB-finance/OpenBBTerminal)",
+        "Description": "Investment Research for Everyone, Anywhere.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/OpenBB-finance/OpenBBTerminal)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "OpenBB Terminal",
+        "Link": "https://github.com/OpenBB-finance/OpenBBTerminal",
+        "Repo_Path": "OpenBB-finance/OpenBBTerminal"
+      },
+      {
+        "Repository": "[TuShare](https://github.com/waditu/tushare)",
+        "Description": "TuShare is a utility for crawling historical data of China stocks",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/waditu/tushare)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "TuShare",
+        "Link": "https://github.com/waditu/tushare",
+        "Repo_Path": "waditu/tushare"
+      },
+      {
+        "Repository": "[yfinance](https://github.com/ranaroussi/yfinance)",
+        "Description": "yfinance offers a threaded and Pythonic way to download market data from Yahoo!\u24c7 finance.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ranaroussi/yfinance)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "yfinance",
+        "Link": "https://github.com/ranaroussi/yfinance",
+        "Repo_Path": "ranaroussi/yfinance"
+      },
+      {
+        "Repository": "[AkShare](https://github.com/akfamily/akshare)",
+        "Description": "AKShare is an elegant and simple financial data interface library for Python, built for human beings!",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/akfamily/akshare)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "AkShare",
+        "Link": "https://github.com/akfamily/akshare",
+        "Repo_Path": "akfamily/akshare"
+      },
+      {
+        "Repository": "[pandas-datareader](https://github.com/pydata/pandas-datareader)",
+        "Description": "Up to date remote data access for pandas, works for multiple versions of pandas.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pydata/pandas-datareader)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "pandas-datareader",
+        "Link": "https://github.com/pydata/pandas-datareader",
+        "Repo_Path": "pydata/pandas-datareader"
+      },
+      {
+        "Repository": "[Quandl](https://github.com/quandl/quandl-python)",
+        "Description": "Get millions of financial and economic dataset from hundreds of publishers via a single free API.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/quandl/quandl-python)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Quandl",
+        "Link": "https://github.com/quandl/quandl-python",
+        "Repo_Path": "quandl/quandl-python"
+      },
+      {
+        "Repository": "[findatapy](https://github.com/cuemacro/findatapy)",
+        "Description": "findatapy creates an easy to use Python API to download market data from many sources including Quandl, Bloomberg, Yahoo, Google etc. using a unified high level interface.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/cuemacro/findatapy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "findatapy",
+        "Link": "https://github.com/cuemacro/findatapy",
+        "Repo_Path": "cuemacro/findatapy"
+      },
+      {
+        "Repository": "[Investpy](https://github.com/alvarobartt/investpy)",
+        "Description": "Financial Data Extraction from Investing.com with Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/alvarobartt/investpy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Investpy",
+        "Link": "https://github.com/alvarobartt/investpy",
+        "Repo_Path": "alvarobartt/investpy"
+      },
+      {
+        "Repository": "[Fundamental Analysis Data](https://github.com/JerBouma/FundamentalAnalysis)",
+        "Description": "Fully-fledged Fundamental Analysis package capable of collecting 20 years of Company Profiles, Financial Statements, Ratios and Stock Data of 20.000+ companies.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/JerBouma/FundamentalAnalysis)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Fundamental Analysis Data",
+        "Link": "https://github.com/JerBouma/FundamentalAnalysis",
+        "Repo_Path": "JerBouma/FundamentalAnalysis"
+      },
+      {
+        "Repository": "[Wallstreet](https://github.com/mcdallas/wallstreet)",
+        "Description": "Wallstreet: Real time Stock and Option tools",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/mcdallas/wallstreet)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Wallstreet",
+        "Link": "https://github.com/mcdallas/wallstreet",
+        "Repo_Path": "mcdallas/wallstreet"
+      }
+    ]
+  },
+  {
+    "name": "Cryptocurrencies",
+    "items": [
+      {
+        "Repository": "[Cryptofeed](https://github.com/bmoscon/cryptofeed)",
+        "Description": "Cryptocurrency Exchange Websocket Data Feed Handler with Asyncio",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/bmoscon/cryptofeed)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Cryptofeed",
+        "Link": "https://github.com/bmoscon/cryptofeed",
+        "Repo_Path": "bmoscon/cryptofeed"
+      },
+      {
+        "Repository": "[Gekko-Datasets](https://github.com/xFFFFF/Gekko-Datasets)",
+        "Description": "Gekko trading bot dataset dumps. Download and use history files in SQLite format.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/xFFFFF/Gekko-Datasets)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Gekko-Datasets",
+        "Link": "https://github.com/xFFFFF/Gekko-Datasets",
+        "Repo_Path": "xFFFFF/Gekko-Datasets"
+      },
+      {
+        "Repository": "[CryptoInscriber](https://github.com/Optixal/CryptoInscriber)",
+        "Description": "A live crypto currency historical trade data blotter. Download live historical trade data from any crypto exchange.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/Optixal/CryptoInscriber)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "CryptoInscriber",
+        "Link": "https://github.com/Optixal/CryptoInscriber",
+        "Repo_Path": "Optixal/CryptoInscriber"
+      },
+      {
+        "Repository": "[Crypto Lake](https://github.com/crypto-lake/lake-api)",
+        "Description": "High frequency order book & trade data for crypto",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/crypto-lake/lake-api)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Crypto Lake",
+        "Link": "https://github.com/crypto-lake/lake-api",
+        "Repo_Path": "crypto-lake/lake-api"
+      }
+    ]
+  },
+  {
+    "name": "Data Science",
+    "items": [
+      {
+        "Repository": "[TensorFlow](https://github.com/tensorflow/tensorflow)",
+        "Description": "Fundamental algorithms for scientific computing in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/tensorflow/tensorflow)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "TensorFlow",
+        "Link": "https://github.com/tensorflow/tensorflow",
+        "Repo_Path": "tensorflow/tensorflow"
+      },
+      {
+        "Repository": "[Pytorch](https://github.com/pytorch/pytorch)",
+        "Description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pytorch/pytorch)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Pytorch",
+        "Link": "https://github.com/pytorch/pytorch",
+        "Repo_Path": "pytorch/pytorch"
+      },
+      {
+        "Repository": "[Keras](https://github.com/keras-team/keras)",
+        "Description": "The most user friendly Deep Learning for humans in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/keras-team/keras)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Keras",
+        "Link": "https://github.com/keras-team/keras",
+        "Repo_Path": "keras-team/keras"
+      },
+      {
+        "Repository": "[Scikit-learn](https://github.com/scikit-learn/scikit-learn)",
+        "Description": "Machine learning in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/scikit-learn/scikit-learn)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Scikit-learn",
+        "Link": "https://github.com/scikit-learn/scikit-learn",
+        "Repo_Path": "scikit-learn/scikit-learn"
+      },
+      {
+        "Repository": "[Pandas](https://github.com/pandas-dev/pandas)",
+        "Description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pandas-dev/pandas)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Pandas",
+        "Link": "https://github.com/pandas-dev/pandas",
+        "Repo_Path": "pandas-dev/pandas"
+      },
+      {
+        "Repository": "[Numpy](https://github.com/numpy/numpy)",
+        "Description": "The fundamental package for scientific computing with Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/numpy/numpy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Numpy",
+        "Link": "https://github.com/numpy/numpy",
+        "Repo_Path": "numpy/numpy"
+      },
+      {
+        "Repository": "[Scipy](https://github.com/scipy/scipy)",
+        "Description": "Fundamental algorithms for scientific computing in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/scipy/scipy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Scipy",
+        "Link": "https://github.com/scipy/scipy",
+        "Repo_Path": "scipy/scipy"
+      },
+      {
+        "Repository": "[PyMC](https://github.com/pymc-devs/pymc)",
+        "Description": "Probabilistic Programming in Python: Bayesian Modeling and Probabilistic Machine Learning with Aesara",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pymc-devs/pymc)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "PyMC",
+        "Link": "https://github.com/pymc-devs/pymc",
+        "Repo_Path": "pymc-devs/pymc"
+      },
+      {
+        "Repository": "[Cvxpy](https://github.com/cvxpy/cvxpy)",
+        "Description": "A Python-embedded modeling language for convex optimization problems.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/cvxpy/cvxpy)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Cvxpy",
+        "Link": "https://github.com/cvxpy/cvxpy",
+        "Repo_Path": "cvxpy/cvxpy"
+      }
+    ]
+  },
+  {
+    "name": "Databases",
+    "items": [
+      {
+        "Repository": "[Marketstore](https://github.com/alpacahq/marketstore)",
+        "Description": "DataFrame Server for Financial Timeseries Data",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/alpacahq/marketstore)",
+        "Made with": "![made-with-go](https://img.shields.io/badge/Made%20with-Go-1f425f.svg)",
+        "Name": "Marketstore",
+        "Link": "https://github.com/alpacahq/marketstore",
+        "Repo_Path": "alpacahq/marketstore"
+      },
+      {
+        "Repository": "[Tectonicdb](https://github.com/0b01/tectonicdb)",
+        "Description": "Tectonicdb is a fast, highly compressed standalone database and streaming protocol for order book ticks.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/0b01/tectonicdb)",
+        "Made with": "![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)",
+        "Name": "Tectonicdb",
+        "Link": "https://github.com/0b01/tectonicdb",
+        "Repo_Path": "0b01/tectonicdb"
+      },
+      {
+        "Repository": "[ArcticDB (Man Group)](https://github.com/man-group/arcticdb)",
+        "Description": "High performance datastore for time series and tick data",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/man-group/ArcticDB)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "ArcticDB (Man Group)",
+        "Link": "https://github.com/man-group/arcticdb",
+        "Repo_Path": "man-group/ArcticDB"
+      }
+    ]
+  },
+  {
+    "name": "Graph Computation",
+    "items": [
+      {
+        "Repository": "[Ray](https://github.com/ray-project/ray)",
+        "Description": "An open source framework that provides a simple, universal API for building distributed applications.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/ray-project/ray)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Ray",
+        "Link": "https://github.com/ray-project/ray",
+        "Repo_Path": "ray-project/ray"
+      },
+      {
+        "Repository": "[Dask](https://github.com/dask/dask)",
+        "Description": "Parallel computing with task scheduling in Python with a Pandas like API",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/dask/dask)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Dask",
+        "Link": "https://github.com/dask/dask",
+        "Repo_Path": "dask/dask"
+      },
+      {
+        "Repository": "[Incremental (JaneStreet)](https://github.com/janestreet/incremental)",
+        "Description": "Incremental is a library that gives you a way of building complex computations that can update efficiently in response to their inputs changing, inspired by the work of Umut Acar et. al. on self-adjusting computations. Incremental can be useful in a number of applications",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/janestreet/incremental)",
+        "Made with": "![made-with-ocaml](https://img.shields.io/badge/Made%20with-Ocaml-1f425f.svg)",
+        "Name": "Incremental (JaneStreet)",
+        "Link": "https://github.com/janestreet/incremental",
+        "Repo_Path": "janestreet/incremental"
+      },
+      {
+        "Repository": "[Man MDF](https://github.com/man-group/mdf)",
+        "Description": "Data-flow programming toolkit for Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/man-group/mdf)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Man MDF",
+        "Link": "https://github.com/man-group/mdf",
+        "Repo_Path": "man-group/mdf"
+      },
+      {
+        "Repository": "[GraphKit](https://github.com/yahoo/graphkit)",
+        "Description": "A lightweight Python module for creating and running ordered graphs of computations.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/yahoo/graphkit)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "GraphKit",
+        "Link": "https://github.com/yahoo/graphkit",
+        "Repo_Path": "yahoo/graphkit"
+      },
+      {
+        "Repository": "[Tributary](https://github.com/timkpaine/tributary)",
+        "Description": "Streaming reactive and dataflow graphs in Python",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/timkpaine/tributary)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Tributary",
+        "Link": "https://github.com/timkpaine/tributary",
+        "Repo_Path": "timkpaine/tributary"
+      }
+    ]
+  },
+  {
+    "name": "Machine Learning",
+    "items": [
+      {
+        "Repository": "[QLib (Microsoft)](https://github.com/microsoft/qlib)",
+        "Description": "Qlib is an AI-oriented quantitative investment platform, which aims to realize the potential, empower the research, and create the value of AI technologies in quantitative investment. With Qlib, you can easily try your ideas to create better Quant investment strategies. An increasing number of SOTA Quant research works/papers are released in Qlib.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/microsoft/qlib)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "QLib (Microsoft)",
+        "Link": "https://github.com/microsoft/qlib",
+        "Repo_Path": "microsoft/qlib"
+      },
+      {
+        "Repository": "[FinRL](https://github.com/AI4Finance-Foundation/FinRL)",
+        "Description": "FinRL is the first open-source framework to demonstrate the great potential of applying deep reinforcement learning in quantitative finance.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/AI4Finance-Foundation/FinRL)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "FinRL",
+        "Link": "https://github.com/AI4Finance-Foundation/FinRL",
+        "Repo_Path": "AI4Finance-Foundation/FinRL"
+      },
+      {
+        "Repository": "[MlFinLab (Hudson & Thames)](https://github.com/hudson-and-thames/mlfinlab)",
+        "Description": "MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/hudson-and-thames/mlfinlab)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "MlFinLab (Hudson & Thames)",
+        "Link": "https://github.com/hudson-and-thames/mlfinlab",
+        "Repo_Path": "hudson-and-thames/mlfinlab"
+      },
+      {
+        "Repository": "[TradingGym](https://github.com/Yvictor/TradingGym)",
+        "Description": "Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/Yvictor/TradingGym)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "TradingGym",
+        "Link": "https://github.com/Yvictor/TradingGym",
+        "Repo_Path": "Yvictor/TradingGym"
+      },
+      {
+        "Repository": "[Stock Trading Bot using Deep Q-Learning](https://github.com/pskrunner14/trading-bot)",
+        "Description": "Stock Trading Bot using Deep Q-Learning",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/pskrunner14/trading-bot)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Stock Trading Bot using Deep Q-Learning",
+        "Link": "https://github.com/pskrunner14/trading-bot",
+        "Repo_Path": "pskrunner14/trading-bot"
+      }
+    ]
+  },
+  {
+    "name": "TimeSeries Analysis",
+    "items": [
+      {
+        "Repository": "[Facebook Prophet](https://github.com/facebook/prophet)",
+        "Description": "Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linear growth.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/facebook/prophet)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "Facebook Prophet",
+        "Link": "https://github.com/facebook/prophet",
+        "Repo_Path": "facebook/prophet"
+      },
+      {
+        "Repository": "[statsmodels](https://github.com/statsmodels/statsmodels)",
+        "Description": "Python module that allows users to explore data, estimate statistical models, and perform statistical tests.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/statsmodels/statsmodels)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "statsmodels",
+        "Link": "https://github.com/statsmodels/statsmodels",
+        "Repo_Path": "statsmodels/statsmodels"
+      },
+      {
+        "Repository": "[tsfresh](https://github.com/blue-yonder/tsfresh)",
+        "Description": "Automatic extraction of relevant features from time series.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/blue-yonder/tsfresh)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "tsfresh",
+        "Link": "https://github.com/blue-yonder/tsfresh",
+        "Repo_Path": "blue-yonder/tsfresh"
+      },
+      {
+        "Repository": "[pmdarima](https://github.com/alkaline-ml/pmdarima)",
+        "Description": "A statistical library designed to fill the void in Python's time series analysis capabilities, including the equivalent of R's auto.arima function.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/alkaline-ml/pmdarima)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "pmdarima",
+        "Link": "https://github.com/alkaline-ml/pmdarima",
+        "Repo_Path": "alkaline-ml/pmdarima"
+      }
+    ]
+  },
+  {
+    "name": "Visualization",
+    "items": [
+      {
+        "Repository": "[D-Tale (Man Group)](https://github.com/man-group/dtale)",
+        "Description": "D-Tale is the combination of a Flask back-end and a React front-end to bring you an easy way to view & analyze Pandas data structures.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/man-group/dtale)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "D-Tale (Man Group)",
+        "Link": "https://github.com/man-group/dtale",
+        "Repo_Path": "man-group/dtale"
+      },
+      {
+        "Repository": "[mplfinance](https://github.com/matplotlib/mplfinance)",
+        "Description": "Financial Markets Data Visualization using Matplotlib",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/matplotlib/mplfinance)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "mplfinance",
+        "Link": "https://github.com/matplotlib/mplfinance",
+        "Repo_Path": "matplotlib/mplfinance"
+      },
+      {
+        "Repository": "[btplotting](https://github.com/happydasch/btplotting)",
+        "Description": "btplotting provides plotting for backtests, optimization results and live data from backtrader.",
+        "Stars": "![GitHub stars](https://badgen.net/github/stars/happydasch/btplotting)",
+        "Made with": "![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)",
+        "Name": "btplotting",
+        "Link": "https://github.com/happydasch/btplotting",
+        "Repo_Path": "happydasch/btplotting"
+      }
+    ]
+  },
+  {
+    "name": "Bonds, commodities, currencies, equities",
+    "items": [
+      {
+        "Title": "Time Series Momentum Effect",
+        "Sharpe Ratio": "`0.576`",
+        "Volatility": "`20.5%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/time-series-momentum-effect.py)",
+        "Source": "[Paper](https://pages.stern.nyu.edu/~lpederse/papers/TimeSeriesMomentum.pdf)",
+        "Name": "Time Series Momentum Effect"
+      },
+      {
+        "Title": "Short Term Reversal with Futures",
+        "Sharpe Ratio": "`-0.05`",
+        "Volatility": "`12.3%`",
+        "Rebalancing": "`Weekly`",
+        "Implementation": "[QuantConnect](./static/strategies/asset-class-momentum-rotational-system.py)",
+        "Source": "[Paper](https://ideas.repec.org/a/eee/jbfina/v28y2004i6p1337-1361.html)",
+        "Name": "Short Term Reversal with Futures"
+      }
+    ]
+  },
+  {
+    "name": "Bonds, commodities, equities, REITs",
+    "items": [
+      {
+        "Title": "Asset Class Trend-Following",
+        "Sharpe Ratio": "`0.502`",
+        "Volatility": "`10.4%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/asset-class-trend-following.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=962461)",
+        "Name": "Asset Class Trend-Following"
+      },
+      {
+        "Title": "Momentum Asset Allocation Strategy",
+        "Sharpe Ratio": "`0.321`",
+        "Volatility": "`11%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/asset-class-trend-following.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1585517)",
+        "Name": "Momentum Asset Allocation Strategy"
+      }
+    ]
+  },
+  {
+    "name": "Bonds, equities",
+    "items": [
+      {
+        "Title": "Paired Switching",
+        "Sharpe Ratio": "`0.691`",
+        "Volatility": "`9.5%`",
+        "Rebalancing": "`Quarterly`",
+        "Implementation": "[QuantConnect](./static/strategies/paired-switching.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1917044)",
+        "Name": "Paired Switching"
+      },
+      {
+        "Title": "FED Model",
+        "Sharpe Ratio": "`0.369`",
+        "Volatility": "`14.3%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/fed-model.py)",
+        "Source": "[Paper](https://www.researchgate.net/publication/228267011_The_FED_Model_and_Expected_Asset_Returns)",
+        "Name": "FED Model"
+      }
+    ]
+  },
+  {
+    "name": "Bonds, equities, REITs",
+    "items": [
+      {
+        "Title": "Value and Momentum Factors across Asset Classes",
+        "Sharpe Ratio": "`0.155`",
+        "Volatility": "`9.8%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/value-and-momentum-factors-across-asset-classes.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1079975)",
+        "Name": "Value and Momentum Factors across Asset Classes"
+      }
+    ]
+  },
+  {
+    "name": "Commodities",
+    "items": [
+      {
+        "Title": "Skewness Effect in Commodities",
+        "Sharpe Ratio": "`0.482`",
+        "Volatility": "`17.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/skewness-effect-in-commodities.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2671165)",
+        "Name": "Skewness Effect in Commodities"
+      },
+      {
+        "Title": "Return Asymmetry Effect in Commodity Futures",
+        "Sharpe Ratio": "`0.239`",
+        "Volatility": "`13.4%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/return-asymmetry-effect-in-commodity-futures.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3918896)",
+        "Name": "Return Asymmetry Effect in Commodity Futures"
+      },
+      {
+        "Title": "Momentum Effect in Commodities",
+        "Sharpe Ratio": "`0.14`",
+        "Volatility": "`20.3%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-effect-in-commodities.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=702281)",
+        "Name": "Momentum Effect in Commodities"
+      },
+      {
+        "Title": "Term Structure Effect in Commodities",
+        "Sharpe Ratio": "`0.128`",
+        "Volatility": "`23.1%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/term-structure-effect-in-commodities.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1127213)",
+        "Name": "Term Structure Effect in Commodities"
+      },
+      {
+        "Title": "Trading WTI/BRENT Spread",
+        "Sharpe Ratio": "`-0.199`",
+        "Volatility": "`11.6%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/trading-wti-brent-spread.py)",
+        "Source": "[Paper](https://link.springer.com/article/10.1057/jdhf.2009.24)",
+        "Name": "Trading WTI/BRENT Spread"
+      }
+    ]
+  },
+  {
+    "name": "Cryptos",
+    "items": [
+      {
+        "Title": "Overnight Seasonality in Bitcoin",
+        "Sharpe Ratio": "`0.892`",
+        "Volatility": "`20.8%`",
+        "Rebalancing": "`Intraday`",
+        "Implementation": "[QuantConnect](./static/strategies/intraday-seasonality-in-bitcoin.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4081000)",
+        "Name": "Overnight Seasonality in Bitcoin"
+      },
+      {
+        "Title": "Rebalancing Premium in Cryptocurrencies",
+        "Sharpe Ratio": "`0.698`",
+        "Volatility": "`27.5%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/rebalancing-premium-in-cryptocurrencies.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3982120)",
+        "Name": "Rebalancing Premium in Cryptocurrencies"
+      }
+    ]
+  },
+  {
+    "name": "Currencies",
+    "items": [
+      {
+        "Title": "FX Carry Trade",
+        "Sharpe Ratio": "`0.254`",
+        "Volatility": "`7.8%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/fx-carry-trade.py)",
+        "Source": "[Paper](http://globalmarkets.db.com/new/docs/dbCurrencyReturns_March2009.pdf)",
+        "Name": "FX Carry Trade"
+      },
+      {
+        "Title": "Dollar Carry Trade",
+        "Sharpe Ratio": "`0.113`",
+        "Volatility": "`5.8%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/dollar-carry-trade.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1541230)",
+        "Name": "Dollar Carry Trade"
+      },
+      {
+        "Title": "Currency Momentum Factor",
+        "Sharpe Ratio": "`-0.01`",
+        "Volatility": "`6.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/currency-momentum-factor.py)",
+        "Source": "[Paper](http://globalmarkets.db.com/new/docs/dbCurrencyReturns_March2009.pdf)",
+        "Name": "Currency Momentum Factor"
+      },
+      {
+        "Title": "Currency Value Factor \u2013 PPP Strategy",
+        "Sharpe Ratio": "`-0.103`",
+        "Volatility": "`5%`",
+        "Rebalancing": "`Quarterly`",
+        "Implementation": "[QuantConnect](./static/strategies/currency-value-factor-ppp-strategy.py)",
+        "Source": "[Paper](http://globalmarkets.db.com/new/docs/dbCurrencyReturns_March2009.pdf)",
+        "Name": "Currency Value Factor \u2013 PPP Strategy"
+      }
+    ]
+  },
+  {
+    "name": "Equities",
+    "items": [
+      {
+        "Title": "Asset Growth Effect",
+        "Sharpe Ratio": "`0.835`",
+        "Volatility": "`10.2%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/asset-growth-effect.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1335524)",
+        "Name": "Asset Growth Effect"
+      },
+      {
+        "Title": "Short Term Reversal Effect in Stocks",
+        "Sharpe Ratio": "`0.816`",
+        "Volatility": "`21.4%`",
+        "Rebalancing": "`Weekly`",
+        "Implementation": "[QuantConnect](./static/strategies/short-term-reversal-in-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1605049)",
+        "Name": "Short Term Reversal Effect in Stocks"
+      },
+      {
+        "Title": "Reversal During Earnings-Announcements",
+        "Sharpe Ratio": "`0.785`",
+        "Volatility": "`25.7%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/reversal-during-earnings-announcements.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2275982)",
+        "Name": "Reversal During Earnings-Announcements"
+      },
+      {
+        "Title": "Size Factor \u2013 Small Capitalization Stocks Premium",
+        "Sharpe Ratio": "`0.747`",
+        "Volatility": "`11.1%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/small-capitalization-stocks-premium-anomaly.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3177539)",
+        "Name": "Size Factor \u2013 Small Capitalization Stocks Premium"
+      },
+      {
+        "Title": "Low Volatility Factor Effect in Stocks",
+        "Sharpe Ratio": "`0.717`",
+        "Volatility": "`11.5%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/low-volatility-factor-effect-in-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=980865)",
+        "Name": "Low Volatility Factor Effect in Stocks"
+      },
+      {
+        "Title": "How to Use Lexical Density of Company Filings",
+        "Sharpe Ratio": "`0.688`",
+        "Volatility": "`10.4%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/how-to-use-lexical-density-of-company-filings.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3921091)",
+        "Name": "How to Use Lexical Density of Company Filings"
+      },
+      {
+        "Title": "Volatility Risk Premium Effect",
+        "Sharpe Ratio": "`0.637`",
+        "Volatility": "`13.2%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/volatility-risk-premium-effect.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=189840)",
+        "Name": "Volatility Risk Premium Effect"
+      },
+      {
+        "Title": "Pairs Trading with Stocks",
+        "Sharpe Ratio": "`0.634`",
+        "Volatility": "`8.5%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/pairs-trading-with-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=141615)",
+        "Name": "Pairs Trading with Stocks"
+      },
+      {
+        "Title": "Crude Oil Predicts Equity Returns",
+        "Sharpe Ratio": "`0.599`",
+        "Volatility": "`11.5%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/crude-oil-predicts-equity-returns.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=460500)",
+        "Name": "Crude Oil Predicts Equity Returns"
+      },
+      {
+        "Title": "Betting Against Beta Factor in Stocks",
+        "Sharpe Ratio": "`0.594`",
+        "Volatility": "`18.9%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/betting-against-beta-factor-in-stocks.py)",
+        "Source": "[Paper](https://pages.stern.nyu.edu/~lpederse/papers/BettingAgainstBeta.pdf)",
+        "Name": "Betting Against Beta Factor in Stocks"
+      },
+      {
+        "Title": "Trend-following Effect in Stocks",
+        "Sharpe Ratio": "`0.569`",
+        "Volatility": "`15.2%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/trend-following-effect-in-stocks.py)",
+        "Source": "[Paper](https://www.cis.upenn.edu/~mkearns/finread/trend.pdf)",
+        "Name": "Trend-following Effect in Stocks"
+      },
+      {
+        "Title": "ESG Factor Momentum Strategy",
+        "Sharpe Ratio": "`0.559`",
+        "Volatility": "`21.8%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/esg-factor-momentum-strategy.py)",
+        "Source": "[Paper](https://www.semanticscholar.org/paper/Can-ESG-Add-Alpha-An-Analysis-of-ESG-Tilt-and-Nagy-Kassam/64f77da4f8ce5906a73ffe4e9eec7c49c0960acc)",
+        "Name": "ESG Factor Momentum Strategy"
+      },
+      {
+        "Title": "Value (Book-to-Market) Factor",
+        "Sharpe Ratio": "`0.526`",
+        "Volatility": "`11.9%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/value-book-to-market-factor.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2595747)",
+        "Name": "Value (Book-to-Market) Factor"
+      },
+      {
+        "Title": "Soccer Clubs\u2019 Stocks Arbitrage",
+        "Sharpe Ratio": "`0.515`",
+        "Volatility": "`14.2%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/soccer-clubs-stocks-arbitrage.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1343685)",
+        "Name": "Soccer Clubs\u2019 Stocks Arbitrage"
+      },
+      {
+        "Title": "Synthetic Lending Rates Predict Subsequent Market Return",
+        "Sharpe Ratio": "`0.494`",
+        "Volatility": "`13.7%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/synthetic-lending-rates-predict-subsequent-market-return.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3976307)",
+        "Name": "Synthetic Lending Rates Predict Subsequent Market Return"
+      },
+      {
+        "Title": "Option-Expiration Week Effect",
+        "Sharpe Ratio": "`0.452`",
+        "Volatility": "`5%`",
+        "Rebalancing": "`Weekly`",
+        "Implementation": "[QuantConnect](./static/strategies/option-expiration-week-effect.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1571786)",
+        "Name": "Option-Expiration Week Effect"
+      },
+      {
+        "Title": "Dispersion Trading",
+        "Sharpe Ratio": "`0.432`",
+        "Volatility": "`8.1%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/dispersion-trading.py)",
+        "Source": "[Paper](https://www.academia.edu/16327015/EQUILIBRIUM_INDEX_AND_SINGLE_STOCK_VOLATILITY_RISK_PREMIA)",
+        "Name": "Dispersion Trading"
+      },
+      {
+        "Title": "Momentum in Mutual Fund Returns",
+        "Sharpe Ratio": "`0.414`",
+        "Volatility": "`13.6%`",
+        "Rebalancing": "`Quarterly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-in-mutual-fund-returns.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1462408)",
+        "Name": "Momentum in Mutual Fund Returns"
+      },
+      {
+        "Title": "Sector Momentum \u2013 Rotational System",
+        "Sharpe Ratio": "`0.401`",
+        "Volatility": "`14.1%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/sector-momentum-rotational-system.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1585517)",
+        "Name": "Sector Momentum \u2013 Rotational System"
+      },
+      {
+        "Title": "Combining Smart Factors Momentum and Market Portfolio",
+        "Sharpe Ratio": "`0.388`",
+        "Volatility": "`8.2%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/combining-smart-factors-momentum-and-market-portfolio.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3745517)",
+        "Name": "Combining Smart Factors Momentum and Market Portfolio"
+      },
+      {
+        "Title": "Momentum and Reversal Combined with Volatility Effect in Stocks",
+        "Sharpe Ratio": "`0.375`",
+        "Volatility": "`17%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-and-reversal-combined-with-volatility-effect-in-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1679464)",
+        "Name": "Momentum and Reversal Combined with Volatility Effect in Stocks"
+      },
+      {
+        "Title": "Market Sentiment and an Overnight Anomaly",
+        "Sharpe Ratio": "`0.369`",
+        "Volatility": "`3.6%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/market-sentiment-and-an-overnight-anomaly.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3829582)",
+        "Name": "Market Sentiment and an Overnight Anomaly"
+      },
+      {
+        "Title": "January Barometer",
+        "Sharpe Ratio": "`0.365`",
+        "Volatility": "`7.4%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/january-barometer.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1436516)",
+        "Name": "January Barometer"
+      },
+      {
+        "Title": "R&D Expenditures and Stock Returns",
+        "Sharpe Ratio": "`0.354`",
+        "Volatility": "`8.1%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/rd-expenditures-and-stock-returns.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=227564)",
+        "Name": "R&D Expenditures and Stock Returns"
+      },
+      {
+        "Title": "Value Factor \u2013 CAPE Effect within Countries",
+        "Sharpe Ratio": "`0.351`",
+        "Volatility": "`20.2%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/value-factor-effect-within-countries.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2129474)",
+        "Name": "Value Factor \u2013 CAPE Effect within Countries"
+      },
+      {
+        "Title": "12 Month Cycle in Cross-Section of Stocks Returns",
+        "Sharpe Ratio": "`0.34`",
+        "Volatility": "`43.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/12-month-cycle-in-cross-section-of-stocks-returns.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=687022)",
+        "Name": "12 Month Cycle in Cross-Section of Stocks Returns"
+      },
+      {
+        "Title": "Turn of the Month in Equity Indexes",
+        "Sharpe Ratio": "`0.305`",
+        "Volatility": "`7.2%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/turn-of-the-month-in-equity-indexes.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=917884)",
+        "Name": "Turn of the Month in Equity Indexes"
+      },
+      {
+        "Title": "Payday Anomaly",
+        "Sharpe Ratio": "`0.269`",
+        "Volatility": "`3.8%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/payday-anomaly.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3257064)",
+        "Name": "Payday Anomaly"
+      },
+      {
+        "Title": "Pairs Trading with Country ETFs",
+        "Sharpe Ratio": "`0.257`",
+        "Volatility": "`5.7%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/pairs-trading-with-country-etfs.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1958546)",
+        "Name": "Pairs Trading with Country ETFs"
+      },
+      {
+        "Title": "Residual Momentum Factor",
+        "Sharpe Ratio": "`0.24`",
+        "Volatility": "`9.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/residual-momentum-factor.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2319861)",
+        "Name": "Residual Momentum Factor"
+      },
+      {
+        "Title": "Earnings Announcement Premium",
+        "Sharpe Ratio": "`0.192`",
+        "Volatility": "`3.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/earnings-announcement-premium.py)",
+        "Source": "[Paper](https://www.nber.org/system/files/working_papers/w13090/w13090.pdf)",
+        "Name": "Earnings Announcement Premium"
+      },
+      {
+        "Title": "ROA Effect within Stocks",
+        "Sharpe Ratio": "`0.155`",
+        "Volatility": "`8.7%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/roa-effect-within-stocks.py)",
+        "Source": "[Paper](https://static1.squarespace.com/static/5e6033a4ea02d801f37e15bb/t/5f61583e88f43b7d5b7196b5/1600215105801/Chen_Zhang_JF.pdf)",
+        "Name": "ROA Effect within Stocks"
+      },
+      {
+        "Title": "52-Weeks High Effect in Stocks",
+        "Sharpe Ratio": "`0.153`",
+        "Volatility": "`19%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/52-weeks-high-effect-in-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1787378)",
+        "Name": "52-Weeks High Effect in Stocks"
+      },
+      {
+        "Title": "Combining Fundamental FSCORE and Equity Short-Term Reversals",
+        "Sharpe Ratio": "`0.153`",
+        "Volatility": "`17.6%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/combining-fundamental-fscore-and-equity-short-term-reversals.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3097420)",
+        "Name": "Combining Fundamental FSCORE and Equity Short-Term Reversals"
+      },
+      {
+        "Title": "Betting Against Beta Factor in International Equities",
+        "Sharpe Ratio": "`0.142`",
+        "Volatility": "`9.1%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/betting-against-beta-factor-in-country-equity-indexes.py)",
+        "Source": "[Paper](https://pages.stern.nyu.edu/~lpederse/papers/BettingAgainstBeta.pdf)",
+        "Name": "Betting Against Beta Factor in International Equities"
+      },
+      {
+        "Title": "Consistent Momentum Strategy",
+        "Sharpe Ratio": "`0.128`",
+        "Volatility": "`28.8%`",
+        "Rebalancing": "`6 Months`",
+        "Implementation": "[QuantConnect](./static/strategies/consistent-momentum-strategy.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2652592)",
+        "Name": "Consistent Momentum Strategy"
+      },
+      {
+        "Title": "Short Interest Effect \u2013 Long-Short Version",
+        "Sharpe Ratio": "`0.079`",
+        "Volatility": "`6.6%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/short-interest-effect-long-short-version.py)",
+        "Source": "[Paper](https://www.semanticscholar.org/paper/Why-Do-Short-Interest-Levels-Predict-Stock-Returns-Boehmer-Erturk/06418ef437dc7156229532a97d0f8392373eb297?p2df)",
+        "Name": "Short Interest Effect \u2013 Long-Short Version"
+      },
+      {
+        "Title": "Momentum Factor Combined with Asset Growth Effect",
+        "Sharpe Ratio": "`0.058`",
+        "Volatility": "`25.1%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-factor-combined-with-asset-growth-effect.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1684767)",
+        "Name": "Momentum Factor Combined with Asset Growth Effect"
+      },
+      {
+        "Title": "Momentum Factor Effect in Stocks",
+        "Sharpe Ratio": "`-0.008`",
+        "Volatility": "`21.8%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-factor-effect-in-stocks.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2435323)",
+        "Name": "Momentum Factor Effect in Stocks"
+      },
+      {
+        "Title": "Momentum Factor and Style Rotation Effect",
+        "Sharpe Ratio": "`-0.056`",
+        "Volatility": "`10%`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "[QuantConnect](./static/strategies/momentum-factor-and-style-rotation-effect.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1276815)",
+        "Name": "Momentum Factor and Style Rotation Effect"
+      },
+      {
+        "Title": "Earnings Announcements Combined with Stock Repurchases",
+        "Sharpe Ratio": "`-0.16`",
+        "Volatility": "`0.1%`",
+        "Rebalancing": "`Daily`",
+        "Implementation": "[QuantConnect](./static/strategies/earnings-announcements-combined-with-stock-repurchases.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2589966)",
+        "Name": "Earnings Announcements Combined with Stock Repurchases"
+      },
+      {
+        "Title": "Earnings Quality Factor",
+        "Sharpe Ratio": "`-0.18`",
+        "Volatility": "`28.7%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/earnings-quality-factor.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2179247)",
+        "Name": "Earnings Quality Factor"
+      },
+      {
+        "Title": "Accrual Anomaly",
+        "Sharpe Ratio": "`-0.272`",
+        "Volatility": "`13.7%`",
+        "Rebalancing": "`Yearly`",
+        "Implementation": "[QuantConnect](./static/strategies/accrual-anomaly.py)",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=546108)",
+        "Name": "Accrual Anomaly"
+      },
+      {
+        "Title": "ESG, Price Momentum and Stochastic Optimization",
+        "Sharpe Ratio": "`N/A`",
+        "Volatility": "`N/A`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "",
+        "Source": "[Paper](https://quantpedia.com/strategies/esg-price-momentum-and-stochastic-optimization/)",
+        "Name": "ESG, Price Momentum and Stochastic Optimization"
+      },
+      {
+        "Title": "The Positive Similarity of Company Filings and Stock Returns",
+        "Sharpe Ratio": "`N/A`",
+        "Volatility": "`N/A`",
+        "Rebalancing": "`Monthly`",
+        "Implementation": "",
+        "Source": "[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3690461)",
+        "Name": "The Positive Similarity of Company Filings and Stock Returns"
+      }
+    ]
+  },
+  {
+    "name": "Beginner",
+    "items": [
+      {
+        "Title": "[A Beginner\u2019s Guide to the Stock Market: Everything You Need to Start Making Money Today - Matthew R. Kratter](https://amzn.to/3QN2VdU)",
+        "Reviews": "![](https://badgen.net/badge/reviews/14%20161/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "A Beginner\u2019s Guide to the Stock Market: Everything You Need to Start Making Money Today - Matthew R. Kratter",
+        "Link": "https://amzn.to/3QN2VdU"
+      },
+      {
+        "Title": "[How to Day Trade for a Living: A Beginner\u2019s Guide to Trading Tools and Tactics, Money Management, Discipline and Trading Psychology - Andrew Aziz](https://amzn.to/3bmehFv)",
+        "Reviews": "![](https://badgen.net/badge/reviews/12%20278/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "How to Day Trade for a Living: A Beginner\u2019s Guide to Trading Tools and Tactics, Money Management, Discipline and Trading Psychology - Andrew Aziz",
+        "Link": "https://amzn.to/3bmehFv"
+      },
+      {
+        "Title": "[The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns - John C. Bogle](https://amzn.to/3A4mgkR)",
+        "Reviews": "![](https://badgen.net/badge/reviews/6%20969/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns - John C. Bogle",
+        "Link": "https://amzn.to/3A4mgkR"
+      },
+      {
+        "Title": "[Investing QuickStart Guide: The Simplified Beginner\u2019s Guide to Successfully Navigating the Stock Market, Growing Your Wealth & Creating a Secure Financial Future - Ted D. Snow](https://amzn.to/3A5aRkX)",
+        "Reviews": "![](https://badgen.net/badge/reviews/2%20537/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "Investing QuickStart Guide: The Simplified Beginner\u2019s Guide to Successfully Navigating the Stock Market, Growing Your Wealth & Creating a Secure Financial Future - Ted D. Snow",
+        "Link": "https://amzn.to/3A5aRkX"
+      },
+      {
+        "Title": "[Day Trading QuickStart Guide: The Simplified Beginner\u2019s Guide to Winning Trade Plans, Conquering the Markets, and Becoming a Successful Day Trader - Troy Noonan](https://amzn.to/3HPZijw)",
+        "Reviews": "![](https://badgen.net/badge/reviews/1%20229/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Day Trading QuickStart Guide: The Simplified Beginner\u2019s Guide to Winning Trade Plans, Conquering the Markets, and Becoming a Successful Day Trader - Troy Noonan",
+        "Link": "https://amzn.to/3HPZijw"
+      },
+      {
+        "Title": "[Introduction To Algo Trading: How Retail Traders Can Successfully Compete With Professional Traders - Kevin J Davey](https://amzn.to/39Tf7JC)",
+        "Reviews": "![](https://badgen.net/badge/reviews/131/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4/blue)",
+        "Name": "Introduction To Algo Trading: How Retail Traders Can Successfully Compete With Professional Traders - Kevin J Davey",
+        "Link": "https://amzn.to/39Tf7JC"
+      },
+      {
+        "Title": "[Algorithmic Trading and DMA: An introduction to direct access trading strategies - Barry Johnson](https://amzn.to/3xYb0UN)",
+        "Reviews": "![](https://badgen.net/badge/reviews/69/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Algorithmic Trading and DMA: An introduction to direct access trading strategies - Barry Johnson",
+        "Link": "https://amzn.to/3xYb0UN"
+      }
+    ]
+  },
+  {
+    "name": "Biography",
+    "items": [
+      {
+        "Title": "[My Life as a Quant: Reflections on Physics and Finance - Emanuel Derman](https://amzn.to/3A8KudR)",
+        "Reviews": "![](https://badgen.net/badge/reviews/192/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "My Life as a Quant: Reflections on Physics and Finance - Emanuel Derman",
+        "Link": "https://amzn.to/3A8KudR"
+      },
+      {
+        "Title": "[How I Became a Quant: Insights from 25 of Wall Street\u2019s Elite: - Barry Schachter](https://amzn.to/3Alf8kz)",
+        "Reviews": "![](https://badgen.net/badge/reviews/27/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/3.7/blue)",
+        "Name": "How I Became a Quant: Insights from 25 of Wall Street\u2019s Elite: - Barry Schachter",
+        "Link": "https://amzn.to/3Alf8kz"
+      }
+    ]
+  },
+  {
+    "name": "Coding",
+    "items": [
+      {
+        "Title": "[Python for Finance: Mastering Data-Driven Finance - Yves Hilpisch](https://amzn.to/3NhkTlP)",
+        "Reviews": "![](https://badgen.net/badge/reviews/249/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "Python for Finance: Mastering Data-Driven Finance - Yves Hilpisch",
+        "Link": "https://amzn.to/3NhkTlP"
+      },
+      {
+        "Title": "[Trading Evolved: Anyone can Build Killer Trading Strategies in Python - Andreas F. Clenow](https://amzn.to/3A0jcGB)",
+        "Reviews": "![](https://badgen.net/badge/reviews/173/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Trading Evolved: Anyone can Build Killer Trading Strategies in Python - Andreas F. Clenow",
+        "Link": "https://amzn.to/3A0jcGB"
+      },
+      {
+        "Title": "[Python for Algorithmic Trading: From Idea to Cloud Deployment - Yves Hilpisch](https://amzn.to/3bpkd0C)",
+        "Reviews": "![](https://badgen.net/badge/reviews/90/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Python for Algorithmic Trading: From Idea to Cloud Deployment - Yves Hilpisch",
+        "Link": "https://amzn.to/3bpkd0C"
+      },
+      {
+        "Title": "[Algorithmic Trading with Python: Quantitative Methods and Strategy Development - Chris Conlan](https://amzn.to/3u3cxYo)",
+        "Reviews": "![](https://badgen.net/badge/reviews/48/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.2/blue)",
+        "Name": "Algorithmic Trading with Python: Quantitative Methods and Strategy Development - Chris Conlan",
+        "Link": "https://amzn.to/3u3cxYo"
+      },
+      {
+        "Title": "[Learn Algorithmic Trading: Build and deploy algorithmic trading systems and strategies using Python and advanced data analysis - Sebastien Donadio](https://amzn.to/3NqNghA)",
+        "Reviews": "![](https://badgen.net/badge/reviews/46/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.1/blue)",
+        "Name": "Learn Algorithmic Trading: Build and deploy algorithmic trading systems and strategies using Python and advanced data analysis - Sebastien Donadio",
+        "Link": "https://amzn.to/3NqNghA"
+      }
+    ]
+  },
+  {
+    "name": "Crypto",
+    "items": [
+      {
+        "Title": "[The Bitcoin Standard: The Decentralized Alternative to Central Banking - Saifedean Ammous](https://amzn.to/3QMJgec)",
+        "Reviews": "![](https://badgen.net/badge/reviews/5%20136/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "The Bitcoin Standard: The Decentralized Alternative to Central Banking - Saifedean Ammous",
+        "Link": "https://amzn.to/3QMJgec"
+      },
+      {
+        "Title": "[Bitcoin Billionaires: A True Story of Genius, Betrayal, and Redemption - Ben Mezrich](https://amzn.to/39SkdWt)",
+        "Reviews": "![](https://badgen.net/badge/reviews/1%20787/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "Bitcoin Billionaires: A True Story of Genius, Betrayal, and Redemption - Ben Mezrich",
+        "Link": "https://amzn.to/39SkdWt"
+      },
+      {
+        "Title": "[Mastering Bitcoin: Programming the Open Blockchain - Andreas M. Antonopoulos](https://amzn.to/3NniZ3p)",
+        "Reviews": "![](https://badgen.net/badge/reviews/955/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "Mastering Bitcoin: Programming the Open Blockchain - Andreas M. Antonopoulos",
+        "Link": "https://amzn.to/3NniZ3p"
+      },
+      {
+        "Title": "[Why Buy Bitcoin: Investing Today in the Money of Tomorrow - Andy Edstrom](https://amzn.to/3OMcKqZ)",
+        "Reviews": "![](https://badgen.net/badge/reviews/192/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "Why Buy Bitcoin: Investing Today in the Money of Tomorrow - Andy Edstrom",
+        "Link": "https://amzn.to/3OMcKqZ"
+      }
+    ]
+  },
+  {
+    "name": "General",
+    "items": [
+      {
+        "Title": "[The Intelligent Investor: The Definitive Book on Value Investing - Benjamin Graham, Jason Zweig](https://www.amazon.fr/gp/product/0060555661/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0060555661&linkId=aba73910e4e3873b6cc8364487662bd6)",
+        "Reviews": "![](https://badgen.net/badge/reviews/38%20087/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "The Intelligent Investor: The Definitive Book on Value Investing - Benjamin Graham, Jason Zweig",
+        "Link": "https://www.amazon.fr/gp/product/0060555661/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0060555661&linkId=aba73910e4e3873b6cc8364487662bd6"
+      },
+      {
+        "Title": "[How I Invest My Money: Finance experts reveal how they save, spend, and invest - Joshua Brown, Brian Portnoy](https://amzn.to/3A4rsoU)",
+        "Reviews": "![](https://badgen.net/badge/reviews/892/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "How I Invest My Money: Finance experts reveal how they save, spend, and invest - Joshua Brown, Brian Portnoy",
+        "Link": "https://amzn.to/3A4rsoU"
+      },
+      {
+        "Title": "[Naked Forex: High-Probability Techniques for Trading Without Indicators - Alex Nekritin](https://amzn.to/3NkrAUj)",
+        "Reviews": "![](https://badgen.net/badge/reviews/720/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "Naked Forex: High-Probability Techniques for Trading Without Indicators - Alex Nekritin",
+        "Link": "https://amzn.to/3NkrAUj"
+      },
+      {
+        "Title": "[The Four Pillars of Investing: Lessons for Building a Winning Portfolio - William J. Bernstein](https://www.amazon.fr/gp/product/B0041842TW/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=B0041842TW&linkId=d9bc2fec4f3faa41ca4f24aed3c72122)",
+        "Reviews": "![](https://badgen.net/badge/reviews/441/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "The Four Pillars of Investing: Lessons for Building a Winning Portfolio - William J. Bernstein",
+        "Link": "https://www.amazon.fr/gp/product/B0041842TW/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=B0041842TW&linkId=d9bc2fec4f3faa41ca4f24aed3c72122"
+      },
+      {
+        "Title": "[Option Volatility and Pricing: Advanced Trading Strategies and Techniques, 2nd Edition - Sheldon Natenberg](https://amzn.to/3btOxXL)",
+        "Reviews": "![](https://badgen.net/badge/reviews/388/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "Option Volatility and Pricing: Advanced Trading Strategies and Techniques, 2nd Edition - Sheldon Natenberg",
+        "Link": "https://amzn.to/3btOxXL"
+      },
+      {
+        "Title": "[The Art and Science of Technical Analysis: Market Structure, Price Action, and Trading Strategies - Adam Grimes](https://www.amazon.fr/gp/product/1118115120/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118115120&linkId=d5dc1f0e6727b2663d2186a110a31ad0)",
+        "Reviews": "![](https://badgen.net/badge/reviews/305/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "The Art and Science of Technical Analysis: Market Structure, Price Action, and Trading Strategies - Adam Grimes",
+        "Link": "https://www.amazon.fr/gp/product/1118115120/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118115120&linkId=d5dc1f0e6727b2663d2186a110a31ad0"
+      },
+      {
+        "Title": "[The New Trading for a Living: Psychology, Discipline, Trading Tools and Systems, Risk Control, Trade Management (Wiley Trading) - Alexander Elder](https://www.amazon.fr/gp/product/1118467450/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118467450&linkId=67ee502653bc52a5240ced9fc88eb76d)",
+        "Reviews": "![](https://badgen.net/badge/reviews/242/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "The New Trading for a Living: Psychology, Discipline, Trading Tools and Systems, Risk Control, Trade Management (Wiley Trading) - Alexander Elder",
+        "Link": "https://www.amazon.fr/gp/product/1118467450/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118467450&linkId=67ee502653bc52a5240ced9fc88eb76d"
+      },
+      {
+        "Title": "[Building Winning Algorithmic Trading Systems: A Trader\u2019s Journey From Data Mining to Monte Carlo Simulation to Live Trading (Wiley Trading) - Kevin J Davey](https://amzn.to/39QnsxA)",
+        "Reviews": "![](https://badgen.net/badge/reviews/163/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.2/blue)",
+        "Name": "Building Winning Algorithmic Trading Systems: A Trader\u2019s Journey From Data Mining to Monte Carlo Simulation to Live Trading (Wiley Trading) - Kevin J Davey",
+        "Link": "https://amzn.to/39QnsxA"
+      },
+      {
+        "Title": "[Systematic Trading: A unique new method for designing trading and investing systems - Robert Carver](https://www.amazon.fr/gp/product/0857194453/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0857194453&linkId=32d8bffc32c01041cde066bacab76c04)",
+        "Reviews": "![](https://badgen.net/badge/reviews/123/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.2/blue)",
+        "Name": "Systematic Trading: A unique new method for designing trading and investing systems - Robert Carver",
+        "Link": "https://www.amazon.fr/gp/product/0857194453/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0857194453&linkId=32d8bffc32c01041cde066bacab76c04"
+      },
+      {
+        "Title": "[Quantitative Momentum: A Practitioner\u2019s Guide to Building a Momentum-Based Stock Selection System (Wiley Finance) - Wesley R. Gray, Jack R. Vogel](https://www.amazon.fr/gp/product/111923719X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=111923719X&linkId=b825cb65462a4a9254af3b7dc5328131)",
+        "Reviews": "![](https://badgen.net/badge/reviews/105/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Quantitative Momentum: A Practitioner\u2019s Guide to Building a Momentum-Based Stock Selection System (Wiley Finance) - Wesley R. Gray, Jack R. Vogel",
+        "Link": "https://www.amazon.fr/gp/product/111923719X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=111923719X&linkId=b825cb65462a4a9254af3b7dc5328131"
+      },
+      {
+        "Title": "[Algorithmic Trading: Winning Strategies and Their Rationale - Ernest P. Chan](https://amzn.to/3xWi8kd)",
+        "Reviews": "![](https://badgen.net/badge/reviews/100/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Algorithmic Trading: Winning Strategies and Their Rationale - Ernest P. Chan",
+        "Link": "https://amzn.to/3xWi8kd"
+      },
+      {
+        "Title": "[Leveraged Trading: A professional approach to trading FX, stocks on margin, CFDs, spread bets and futures for all traders - Robert Carver](https://amzn.to/3Nhl6p7)",
+        "Reviews": "![](https://badgen.net/badge/reviews/98/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Leveraged Trading: A professional approach to trading FX, stocks on margin, CFDs, spread bets and futures for all traders - Robert Carver",
+        "Link": "https://amzn.to/3Nhl6p7"
+      },
+      {
+        "Title": "[Trading Systems: A New Approach to System Development and Portfolio Optimisation - Emilio Tomasini, Urban Jaekle](https://www.amazon.fr/gp/product/1905641796/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1905641796&linkId=61e6634242c497498338f73641ce0a80)",
+        "Reviews": "![](https://badgen.net/badge/reviews/67/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Trading Systems: A New Approach to System Development and Portfolio Optimisation - Emilio Tomasini, Urban Jaekle",
+        "Link": "https://www.amazon.fr/gp/product/1905641796/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1905641796&linkId=61e6634242c497498338f73641ce0a80"
+      },
+      {
+        "Title": "[Trading and Exchanges: Market Microstructure for Practitioners - Larry Harris](https://www.amazon.fr/gp/product/0195144708/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0195144708&linkId=e47e596fc0696cbd624726cce05b4500)",
+        "Reviews": "![](https://badgen.net/badge/reviews/61/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Trading and Exchanges: Market Microstructure for Practitioners - Larry Harris",
+        "Link": "https://www.amazon.fr/gp/product/0195144708/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0195144708&linkId=e47e596fc0696cbd624726cce05b4500"
+      },
+      {
+        "Title": "[Trading Systems 2nd edition: A new approach to system development and portfolio optimisation - Emilio Tomasini, Urban Jaekle](https://www.amazon.fr/gp/product/085719755X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=085719755X&linkId=97aa558484a8dc2bf57a5296e7f38cad)",
+        "Reviews": "![](https://badgen.net/badge/reviews/42/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4/blue)",
+        "Name": "Trading Systems 2nd edition: A new approach to system development and portfolio optimisation - Emilio Tomasini, Urban Jaekle",
+        "Link": "https://www.amazon.fr/gp/product/085719755X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=085719755X&linkId=97aa558484a8dc2bf57a5296e7f38cad"
+      },
+      {
+        "Title": "[Machine Trading: Deploying Computer Algorithms to Conquer the Markets - Ernest P. Chan](https://amzn.to/3OIBe4o)",
+        "Reviews": "![](https://badgen.net/badge/reviews/53/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4/blue)",
+        "Name": "Machine Trading: Deploying Computer Algorithms to Conquer the Markets - Ernest P. Chan",
+        "Link": "https://amzn.to/3OIBe4o"
+      },
+      {
+        "Title": "[Quantitative Equity Portfolio Management: An Active Approach to Portfolio Construction and Management (McGraw-Hill Library of Investment and Finance) - Ludwig B Chincarini, Daehwan Kim](https://amzn.to/3yl9u0c)",
+        "Reviews": "![](https://badgen.net/badge/reviews/51/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "Quantitative Equity Portfolio Management: An Active Approach to Portfolio Construction and Management (McGraw-Hill Library of Investment and Finance) - Ludwig B Chincarini, Daehwan Kim",
+        "Link": "https://amzn.to/3yl9u0c"
+      },
+      {
+        "Title": "[Active Portfolio Management: A Quantitative Approach for Producing Superior Returns and Controlling Risk - Richard Grinold, Ronald Kahn](https://amzn.to/3xMKaic)",
+        "Reviews": "![](https://badgen.net/badge/reviews/46/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4/blue)",
+        "Name": "Active Portfolio Management: A Quantitative Approach for Producing Superior Returns and Controlling Risk - Richard Grinold, Ronald Kahn",
+        "Link": "https://amzn.to/3xMKaic"
+      },
+      {
+        "Title": "[Quantitative Technical Analysis: An integrated approach to trading system development and trading management - Dr Howard B Bandy](https://www.amazon.fr/gp/product/0979183855/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0979183855&linkId=8ef7bda69477bdccf90f5ac02ee495b0)",
+        "Reviews": "![](https://badgen.net/badge/reviews/37/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/3.8/blue)",
+        "Name": "Quantitative Technical Analysis: An integrated approach to trading system development and trading management - Dr Howard B Bandy",
+        "Link": "https://www.amazon.fr/gp/product/0979183855/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0979183855&linkId=8ef7bda69477bdccf90f5ac02ee495b0"
+      },
+      {
+        "Title": "[Advances in Active Portfolio Management: New Developments in Quantitative Investing - Richard Grinold, Ronald Kahn](https://amzn.to/3xUTK2z)",
+        "Reviews": "![](https://badgen.net/badge/reviews/19/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "Advances in Active Portfolio Management: New Developments in Quantitative Investing - Richard Grinold, Ronald Kahn",
+        "Link": "https://amzn.to/3xUTK2z"
+      },
+      {
+        "Title": "[Professional Automated Trading: Theory and Practice - Eugene A. Durenard](https://amzn.to/3yhfOpw)",
+        "Reviews": "![](https://badgen.net/badge/reviews/15/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Professional Automated Trading: Theory and Practice - Eugene A. Durenard",
+        "Link": "https://amzn.to/3yhfOpw"
+      },
+      {
+        "Title": "[Algorithmic Trading and Quantitative Strategies (Chapman and Hall/CRC Financial Mathematics Series) - Raja Velu, Maxence Hardy, Daniel Nehren](https://amzn.to/3xUTQXZ)",
+        "Reviews": "![](https://badgen.net/badge/reviews/11/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.2/blue)",
+        "Name": "Algorithmic Trading and Quantitative Strategies (Chapman and Hall/CRC Financial Mathematics Series) - Raja Velu, Maxence Hardy, Daniel Nehren",
+        "Link": "https://amzn.to/3xUTQXZ"
+      },
+      {
+        "Title": "[Quantitative Trading: Algorithms, Analytics, Data, Models, Optimization - Xin Guo, Tze Leung Lai, Howard Shek, Samuel Po-Shing Wong](https://www.amazon.fr/gp/product/0367871815/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0367871815&linkId=3f2ba1cbc0e1fe02e255da740423b2fb)",
+        "Reviews": "![](https://badgen.net/badge/reviews/2/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/3/blue)",
+        "Name": "Quantitative Trading: Algorithms, Analytics, Data, Models, Optimization - Xin Guo, Tze Leung Lai, Howard Shek, Samuel Po-Shing Wong",
+        "Link": "https://www.amazon.fr/gp/product/0367871815/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0367871815&linkId=3f2ba1cbc0e1fe02e255da740423b2fb"
+      }
+    ]
+  },
+  {
+    "name": "High Frequency Trading",
+    "items": [
+      {
+        "Title": "[Inside the Black Box: A Simple Guide to Quantitative and High Frequency Trading - Rishi K. Narang](https://www.amazon.fr/gp/product/1118362411/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118362411&linkId=35e02d4e636350366531a5033597a541)",
+        "Reviews": "![](https://badgen.net/badge/reviews/76/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Inside the Black Box: A Simple Guide to Quantitative and High Frequency Trading - Rishi K. Narang",
+        "Link": "https://www.amazon.fr/gp/product/1118362411/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1118362411&linkId=35e02d4e636350366531a5033597a541"
+      },
+      {
+        "Title": "[Algorithmic and High-Frequency Trading (Mathematics, Finance and Risk) - \u00c1lvaro Cartea, Sebastian Jaimungal, Jos\u00e9 Penalva](https://www.amazon.fr/gp/product/1107091144/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1107091144&linkId=64e3ceb66482d8db6827830964b85613)",
+        "Reviews": "![](https://badgen.net/badge/reviews/52/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.1/blue)",
+        "Name": "Algorithmic and High-Frequency Trading (Mathematics, Finance and Risk) - \u00c1lvaro Cartea, Sebastian Jaimungal, Jos\u00e9 Penalva",
+        "Link": "https://www.amazon.fr/gp/product/1107091144/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1107091144&linkId=64e3ceb66482d8db6827830964b85613"
+      },
+      {
+        "Title": "[The Problem of HFT \u2013 Collected Writings on High Frequency Trading & Stock Market Structure Reform - Haim Bodek](https://www.amazon.fr/gp/product/1481978357/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1481978357&linkId=2f3acf998de645990b681e2ac9f0217c)",
+        "Reviews": "![](https://badgen.net/badge/reviews/38/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4/blue)",
+        "Name": "The Problem of HFT \u2013 Collected Writings on High Frequency Trading & Stock Market Structure Reform - Haim Bodek",
+        "Link": "https://www.amazon.fr/gp/product/1481978357/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1481978357&linkId=2f3acf998de645990b681e2ac9f0217c"
+      },
+      {
+        "Title": "[An Introduction to High-Frequency Finance - Ramazan Gen\u00e7ay, Michel Dacorogna, Ulrich A. Muller, Olivier Pictet, Richard Olsen](https://www.amazon.fr/gp/product/0122796713/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0122796713&linkId=7e6c098026204f399e45d7fbb803dcca)",
+        "Reviews": "![](https://badgen.net/badge/reviews/11/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "An Introduction to High-Frequency Finance - Ramazan Gen\u00e7ay, Michel Dacorogna, Ulrich A. Muller, Olivier Pictet, Richard Olsen",
+        "Link": "https://www.amazon.fr/gp/product/0122796713/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0122796713&linkId=7e6c098026204f399e45d7fbb803dcca"
+      },
+      {
+        "Title": "[Market Microstructure in Practice - Charles-Albert Lehalle, Sophie Laruelle](https://www.amazon.fr/Market-Microstructure-Practice-Sophie-Laruelle/dp/9813231122)",
+        "Reviews": "![](https://badgen.net/badge/reviews/8/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/3.9/blue)",
+        "Name": "Market Microstructure in Practice - Charles-Albert Lehalle, Sophie Laruelle",
+        "Link": "https://www.amazon.fr/Market-Microstructure-Practice-Sophie-Laruelle/dp/9813231122"
+      },
+      {
+        "Title": "[The Financial Mathematics of Market Liquidity - Olivier Gueant](https://www.amazon.com/Financial-Mathematics-Market-Liquidity-Execution/dp/1498725473)",
+        "Reviews": "![](https://badgen.net/badge/reviews/6/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "The Financial Mathematics of Market Liquidity - Olivier Gueant",
+        "Link": "https://www.amazon.com/Financial-Mathematics-Market-Liquidity-Execution/dp/1498725473"
+      },
+      {
+        "Title": "[High-Frequency Trading - Maureen O\u2019Hara, David Easley, Marcos M L\u00f3pez de Prado](https://www.amazon.fr/gp/product/178272009X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=178272009X&linkId=082f861ff6bbe4cca4ef7ccbe620a2c4)",
+        "Reviews": "![](https://badgen.net/badge/reviews/1/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/3/blue)",
+        "Name": "High-Frequency Trading - Maureen O\u2019Hara, David Easley, Marcos M L\u00f3pez de Prado",
+        "Link": "https://www.amazon.fr/gp/product/178272009X/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=178272009X&linkId=082f861ff6bbe4cca4ef7ccbe620a2c4"
+      }
+    ]
+  },
+  {
+    "name": "Machine Learning",
+    "items": [
+      {
+        "Title": "[Dark Pools: The rise of A.I. trading machines and the looming threat to Wall Street - Scott Patterson](https://www.amazon.fr/gp/product/0307887189/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0307887189&linkId=2572cae24ed7de0b279580312daf0f03)",
+        "Reviews": "![](https://badgen.net/badge/reviews/532/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.5/blue)",
+        "Name": "Dark Pools: The rise of A.I. trading machines and the looming threat to Wall Street - Scott Patterson",
+        "Link": "https://www.amazon.fr/gp/product/0307887189/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0307887189&linkId=2572cae24ed7de0b279580312daf0f03"
+      },
+      {
+        "Title": "[Advances in Financial Machine Learning - Marcos Lopez de Prado](https://www.amazon.fr/gp/product/1119482089/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1119482089&linkId=7eff4d3f3d9f2d00d05032f726386e53)",
+        "Reviews": "![](https://badgen.net/badge/reviews/446/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Advances in Financial Machine Learning - Marcos Lopez de Prado",
+        "Link": "https://www.amazon.fr/gp/product/1119482089/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1119482089&linkId=7eff4d3f3d9f2d00d05032f726386e53"
+      },
+      {
+        "Title": "[Machine Learning for Algorithmic Trading: Predictive models to extract signals from market and alternative data for systematic trading strategies with Python, 2nd Edition - Stefan Jansen](https://www.amazon.fr/gp/product/1839217715/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1839217715&linkId=80e3e93e1b6027596858ed0f1fbf10c2)",
+        "Reviews": "![](https://badgen.net/badge/reviews/229/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.4/blue)",
+        "Name": "Machine Learning for Algorithmic Trading: Predictive models to extract signals from market and alternative data for systematic trading strategies with Python, 2nd Edition - Stefan Jansen",
+        "Link": "https://www.amazon.fr/gp/product/1839217715/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1839217715&linkId=80e3e93e1b6027596858ed0f1fbf10c2"
+      },
+      {
+        "Title": "[Machine Learning for Asset Managers (Elements in Quantitative Finance) - Marcos M L\u00f3pez de Prado](https://www.amazon.fr/gp/product/1108792898/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1108792898&linkId=8eb7e3c369d38b36df8dfecf05a622db)",
+        "Reviews": "![](https://badgen.net/badge/reviews/96/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "Machine Learning for Asset Managers (Elements in Quantitative Finance) - Marcos M L\u00f3pez de Prado",
+        "Link": "https://www.amazon.fr/gp/product/1108792898/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1108792898&linkId=8eb7e3c369d38b36df8dfecf05a622db"
+      },
+      {
+        "Title": "[Machine Learning in Finance: From Theory to Practice - Matthew F. Dixon, Igor Halperin, Paul Bilokon](https://www.amazon.fr/gp/product/3030410676/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=3030410676&linkId=5f5f1df6be62ae96ef7a0c536c3ecdb4)",
+        "Reviews": "![](https://badgen.net/badge/reviews/76/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.6/blue)",
+        "Name": "Machine Learning in Finance: From Theory to Practice - Matthew F. Dixon, Igor Halperin, Paul Bilokon",
+        "Link": "https://www.amazon.fr/gp/product/3030410676/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=3030410676&linkId=5f5f1df6be62ae96ef7a0c536c3ecdb4"
+      },
+      {
+        "Title": "[Artificial Intelligence in Finance: A Python-Based Guide - Yves Hilpisch](https://www.amazon.fr/gp/product/1492055433/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1492055433&linkId=7c20249be4d35badb127d6a5423fc495)",
+        "Reviews": "![](https://badgen.net/badge/reviews/38/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.3/blue)",
+        "Name": "Artificial Intelligence in Finance: A Python-Based Guide - Yves Hilpisch",
+        "Link": "https://www.amazon.fr/gp/product/1492055433/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=1492055433&linkId=7c20249be4d35badb127d6a5423fc495"
+      },
+      {
+        "Title": "[Algorithmic Trading Methods: Applications Using Advanced Statistics, Optimization, and Machine Learning Techniques - Robert Kissell](https://www.amazon.fr/gp/product/0128156309/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0128156309&linkId=0a197c0b547a0ee63ccd19389bb42edd)",
+        "Reviews": "![](https://badgen.net/badge/reviews/15/blue)",
+        "Rating": "![](https://badgen.net/badge/rating/4.7/blue)",
+        "Name": "Algorithmic Trading Methods: Applications Using Advanced Statistics, Optimization, and Machine Learning Techniques - Robert Kissell",
+        "Link": "https://www.amazon.fr/gp/product/0128156309/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=darchimbaud-21&creative=6746&linkCode=as2&creativeASIN=0128156309&linkId=0a197c0b547a0ee63ccd19389bb42edd"
+      }
+    ]
+  }
+]
